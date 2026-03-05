@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**deathspyll/deathspyll** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Meu nome é Emanuelly.
 
-Here are some ideas to get you started:
+Estou no 2º I e faço curso técnico em Desenvolvimento de Sistemas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Por enquanto, comecei a aprender Git e GitHub, que são ferramentas importantes para programadores.
+
+Meu professor é de programação back-end, e ainda estou descobrindo qual área quero seguir no futuro — talvez polícia civil ou direito, mas também tenho interesse em tecnologia.
+
+Estou animada para aprender e crescer nessa área!
+
+---
+Este é meu perfil no GitHub.
